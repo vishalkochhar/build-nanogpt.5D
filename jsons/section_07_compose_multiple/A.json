@@ -1,0 +1,37 @@
+{
+    "TP":                               2,
+    "EP":                               2,
+    "CP":                               1,
+    "PP":                               2,
+    "DP":                               1,
+
+    "lr":                               6e-4,
+    "weight_decay":                     0.1,
+    "warmup_steps":                     715,
+    "validationFreq":                   20,
+    "validationSteps":                  20,
+
+    "tokensPerBatch":                   524288,
+    "B":                                64,
+    "T":                                1024,
+    "maxSteps":                         51,                       
+
+    "nHeads":                           12,
+    "nAttentionModules":                12,
+    "embeddingDim":                     768,
+    "linearExpansionFac":               4,
+    "vocabSize":                        50304,
+    
+    "logFile":                          "logs/section_07_compose/A_log.txt",
+    "autocast":                         true,
+    "moeLayers":                        "*",
+
+    "moe":  {
+        "nSharedExperts":      0,
+        "sharedExpansionFac":  0,
+        "nExperts":            8,
+        "expansionFac":        0.25,
+        "topK":                2,
+        "lossFactor":          0.16
+    }
+}

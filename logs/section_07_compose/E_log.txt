@@ -1,0 +1,71 @@
+{'TP': 4, 'EP': 1, 'CP': 1, 'PP': 1, 'DP': 2, 'lr': 0.0006, 'weight_decay': 0.1, 'warmup_steps': 715, 'validationFreq': 20, 'validationSteps': 20, 'tokensPerBatch': 524288, 'B': 64, 'T': 1024, 'maxSteps': 51, 'nHeads': 12, 'nAttentionModules': 12, 'embeddingDim': 768, 'linearExpansionFac': 4, 'vocabSize': 50304, 'logFile': 'logs/section_07_compose/E_log.txt', 'autocast': True, 'moeLayers': '', 'moe': {'nSharedExperts': 0, 'sharedExpansionFac': 0, 'nExperts': 8, 'expansionFac': 0.25, 'topK': 2, 'lossFactor': 0.16}, 'isDistributed': True, 'canPrint': True, 'groups': {'tp': group = tp, member ranks = [0, 1, 2, 3], my_rank = 0, pos = 0, size = 4, 'ep': group = ep, member ranks = [0], my_rank = 0, pos = 0, size = 1, 'cp': group = cp, member ranks = [0], my_rank = 0, pos = 0, size = 1, 'pp': group = pp, member ranks = [0], my_rank = 0, pos = 0, size = 1, 'dp': group = dp, member ranks = [0, 4], my_rank = 0, pos = 0, size = 2}, 'device_type': 'cuda', 'device': 'cuda:0', 'logFileName': 'logs/section_07_compose/E_log.txt'}step:00000 | loss: 10.9390 | time: 26.09 seconds | lr:8.3916e-07 | norm: 3.4027 | tokens/sec:  20094.15
+step:00001 | loss: 10.9265 | time: 1.87 seconds | lr:1.6783e-06 | norm: 3.4223 | tokens/sec:  281010.07
+step:00002 | loss: 10.8949 | time: 0.58 seconds | lr:2.5175e-06 | norm: 3.4101 | tokens/sec:  899072.42
+step:00003 | loss: 10.8570 | time: 0.58 seconds | lr:3.3566e-06 | norm: 3.4609 | tokens/sec:  901786.76
+step:00004 | loss: 10.8045 | time: 0.58 seconds | lr:4.1958e-06 | norm: 3.3851 | tokens/sec:  899491.30
+step:00005 | loss: 10.7370 | time: 0.58 seconds | lr:5.0350e-06 | norm: 3.2893 | tokens/sec:  900988.31
+step:00006 | loss: 10.6632 | time: 0.58 seconds | lr:5.8741e-06 | norm: 3.1332 | tokens/sec:  900987.94
+step:00007 | loss: 10.5853 | time: 0.58 seconds | lr:6.7133e-06 | norm: 3.0004 | tokens/sec:  899284.20
+step:00008 | loss: 10.5174 | time: 0.58 seconds | lr:7.5524e-06 | norm: 2.8257 | tokens/sec:  899776.53
+step:00009 | loss: 10.4375 | time: 0.58 seconds | lr:8.3916e-06 | norm: 2.6916 | tokens/sec:  899318.04
+step:00010 | loss: 10.3631 | time: 0.58 seconds | lr:9.2308e-06 | norm: 2.5476 | tokens/sec:  901350.97
+step:00011 | loss: 10.2908 | time: 0.58 seconds | lr:1.0070e-05 | norm: 2.4935 | tokens/sec:  901263.42
+step:00012 | loss: 10.2402 | time: 0.58 seconds | lr:1.0909e-05 | norm: 2.4099 | tokens/sec:  899422.87
+step:00013 | loss: 10.1827 | time: 0.58 seconds | lr:1.1748e-05 | norm: 2.3502 | tokens/sec:  899947.76
+step:00014 | loss: 10.0998 | time: 0.58 seconds | lr:1.2587e-05 | norm: 2.3739 | tokens/sec:  901938.04
+step:00015 | loss: 10.0558 | time: 0.58 seconds | lr:1.3427e-05 | norm: 2.3213 | tokens/sec:  901769.75
+step:00016 | loss: 10.0183 | time: 0.58 seconds | lr:1.4266e-05 | norm: 2.2726 | tokens/sec:  901559.39
+step:00017 | loss: 9.9633 | time: 0.58 seconds | lr:1.5105e-05 | norm: 2.2569 | tokens/sec:  902046.07
+step:00018 | loss: 9.9483 | time: 0.58 seconds | lr:1.5944e-05 | norm: 2.1560 | tokens/sec:  899063.60
+step:00019 | loss: 9.9074 | time: 0.58 seconds | lr:1.6783e-05 | norm: 2.1391 | tokens/sec:  900109.11
+   validationStep | loss: 9.79660 | time =  12.15 seconds
+==========================================
+Generated samples [rank 0]
+[0]: Hello, I am a language model,. of Carib of the the.aution chanting, the the., agrees the Denisthodox the Carib Lep-thodox.
+[1]: Hello, I am a language model, catchy ask. and Around Tasmania.. the parach, Pf.,. the the,, and teacher the Garg the
+[2]: Hello, I am a language model, glutamate parach. Pf., soak763 and NEED agrees, Churchill... the,itiz,,. the intim
+[3]: Hello, I am a language model, the and. bankers the the the theautiongb the a,, the.., and. the,gbNothing
+==========================================
+
+step:00020 | loss: 9.8110 | time: 47.52 seconds | lr:1.7622e-05 | norm: 2.1981 | tokens/sec:  11032.01
+step:00021 | loss: 9.7631 | time: 0.58 seconds | lr:1.8462e-05 | norm: 2.1572 | tokens/sec:  900807.46
+step:00022 | loss: 9.7188 | time: 0.58 seconds | lr:1.9301e-05 | norm: 2.1363 | tokens/sec:  902006.85
+step:00023 | loss: 9.7179 | time: 0.58 seconds | lr:2.0140e-05 | norm: 2.0475 | tokens/sec:  901702.82
+step:00024 | loss: 9.6532 | time: 0.58 seconds | lr:2.0979e-05 | norm: 2.0709 | tokens/sec:  900891.97
+step:00025 | loss: 9.6242 | time: 0.58 seconds | lr:2.1818e-05 | norm: 2.0151 | tokens/sec:  901501.36
+step:00026 | loss: 9.6115 | time: 0.58 seconds | lr:2.2657e-05 | norm: 1.9852 | tokens/sec:  903097.05
+step:00027 | loss: 9.5674 | time: 0.58 seconds | lr:2.3497e-05 | norm: 1.9959 | tokens/sec:  900986.84
+step:00028 | loss: 9.5034 | time: 0.58 seconds | lr:2.4336e-05 | norm: 2.0291 | tokens/sec:  900217.07
+step:00029 | loss: 9.5024 | time: 0.58 seconds | lr:2.5175e-05 | norm: 1.9720 | tokens/sec:  900929.99
+step:00030 | loss: 9.5006 | time: 0.58 seconds | lr:2.6014e-05 | norm: 1.9686 | tokens/sec:  902376.26
+step:00031 | loss: 9.4528 | time: 0.58 seconds | lr:2.6853e-05 | norm: 1.9691 | tokens/sec:  902643.32
+step:00032 | loss: 9.4802 | time: 0.58 seconds | lr:2.7692e-05 | norm: 1.9352 | tokens/sec:  903582.43
+step:00033 | loss: 9.4046 | time: 0.58 seconds | lr:2.8531e-05 | norm: 1.9946 | tokens/sec:  900735.88
+step:00034 | loss: 9.3093 | time: 0.58 seconds | lr:2.9371e-05 | norm: 2.0888 | tokens/sec:  901022.28
+step:00035 | loss: 9.3505 | time: 0.58 seconds | lr:3.0210e-05 | norm: 1.9302 | tokens/sec:  901468.10
+step:00036 | loss: 9.3521 | time: 0.58 seconds | lr:3.1049e-05 | norm: 1.9143 | tokens/sec:  903189.78
+step:00037 | loss: 9.2858 | time: 0.58 seconds | lr:3.1888e-05 | norm: 1.9670 | tokens/sec:  903210.56
+step:00038 | loss: 9.2528 | time: 0.58 seconds | lr:3.2727e-05 | norm: 1.9251 | tokens/sec:  903055.14
+step:00039 | loss: 9.2387 | time: 0.58 seconds | lr:3.3566e-05 | norm: 1.9067 | tokens/sec:  901462.93
+   validationStep | loss: 9.22056 | time =  1.35 seconds
+==========================================
+Generated samples [rank 0]
+[0]: Hello, I am a language model,. to practitioners
+, the. the,..., the parach the the the the,. its. the
+[1]: Hello, I am a language model, the�. and, of., the...,,. the the., and the the, the
+[2]: Hello, I am a language model, is.. that. the,, and nil the of, the,... ask.., the of
+[3]: Hello, I am a language model, the and..,,,. the the. of, the, the.. and.,.
+ in
+==========================================
+
+step:00040 | loss: 9.2464 | time: 2.10 seconds | lr:3.4406e-05 | norm: 1.8661 | tokens/sec:  250069.00
+step:00041 | loss: 9.1774 | time: 0.58 seconds | lr:3.5245e-05 | norm: 1.9632 | tokens/sec:  901990.20
+step:00042 | loss: 9.1421 | time: 0.58 seconds | lr:3.6084e-05 | norm: 1.9350 | tokens/sec:  902579.59
+step:00043 | loss: 9.1116 | time: 0.58 seconds | lr:3.6923e-05 | norm: 1.9482 | tokens/sec:  902493.65
+step:00044 | loss: 9.1005 | time: 0.58 seconds | lr:3.7762e-05 | norm: 1.8701 | tokens/sec:  903719.45
+step:00045 | loss: 9.0846 | time: 0.58 seconds | lr:3.8601e-05 | norm: 1.8735 | tokens/sec:  903663.75
+step:00046 | loss: 9.0301 | time: 0.58 seconds | lr:3.9441e-05 | norm: 1.8693 | tokens/sec:  902758.19
+step:00047 | loss: 9.0282 | time: 0.58 seconds | lr:4.0280e-05 | norm: 1.8659 | tokens/sec:  902174.86
+step:00048 | loss: 9.0070 | time: 0.58 seconds | lr:4.1119e-05 | norm: 1.8445 | tokens/sec:  901786.39
+step:00049 | loss: 8.9490 | time: 0.58 seconds | lr:4.1958e-05 | norm: 1.8287 | tokens/sec:  903308.50
+step:00050 | loss: 8.9583 | time: 0.58 seconds | lr:4.2797e-05 | norm: 1.7403 | tokens/sec:  903825.31
